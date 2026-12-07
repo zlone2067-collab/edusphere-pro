@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#17143b">
+<title>EDUSPHERE PRO</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f3fb;color:#242344}
+header{background:#17143b;color:white;padding:22px}
+header h2{margin:0;color:#d9c8ff}
+header p{margin:7px 0 0;color:#ddd}
+main{padding:18px;max-width:1100px;margin:auto}
+.welcome{background:linear-gradient(120deg,#29205f,#7654ba);color:white;padding:25px;border-radius:16px}
+.welcome h1{margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px;margin-top:18px}
+.card{background:white;padding:18px;border-radius:14px;box-shadow:0 3px 12px #17143b12}
+.card h3{margin:0 0 9px;color:#392879}
+.card p{color:#777;font-size:13px;min-height:30px}
+button{background:#5b43a0;color:white;border:0;padding:11px 17px;border-radius:8px;cursor:pointer}
+#content{background:white;padding:20px;border-radius:14px;margin-top:22px}
+footer{text-align:center;padding:25px;color:#777;font-size:13px}
+@media(min-width:650px){.grid{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+
+<header>
+<h2>EDUSPHERE PRO</h2>
+<p>One Platform. Every School.</p>
+</header>
+
+<main>
+<div class="welcome">
+<h1>Welcome to EDUSPHERE PRO</h1>
+<p>Smart School Management Platform</p>
+<p>Developed by Mohammad Zaid</p>
+</div>
+
+<h2>Management Dashboard</h2>
+
+<div class="grid">
+<div class="card"><h3>🏫 Schools</h3><p>School directory and management</p><button onclick="show('Schools')">Open</button></div>
+<div class="card"><h3>🎓 Students</h3><p>Admissions and student profiles</p><button onclick="show('Students')">Open</button></div>
+<div class="card"><h3>👨‍🏫 Teachers</h3><p>Teacher and staff records</p><button onclick="show('Teachers')">Open</button></div>
+<div class="card"><h3>📅 Attendance</h3><p>Student and staff attendance</p><button onclick="show('Attendance')">Open</button></div>
+<div class="card"><h3>💳 Fees</h3><p>Fee records and receipts</p><button onclick="show('Fees')">Open</button></div>
+<div class="card"><h3>📝 Examinations</h3><p>Exams and student results</p><button onclick="show('Examinations')">Open</button></div>
+<div class="card"><h3>📚 Homework</h3><p>Assignments and classwork</p><button onclick="show('Homework')">Open</button></div>
+<div class="card"><h3>📢 Notices</h3><p>School announcements</p><button onclick="show('Notices')">Open</button></div>
+<div class="card"><h3>📊 Reports</h3><p>School performance reports</p><button onclick="show('Reports')">Open</button></div>
+<div class="card"><h3>🚌 Transport</h3><p>School transport management</p><button onclick="show('Transport')">Open</button></div>
+<div class="card"><h3>📖 Library</h3><p>Books and library records</p><button onclick="show('Library')">Open</button></div>
+<div class="card"><h3>⚙️ Settings</h3><p>Platform settings</p><button onclick="show('Settings')">Open</button></div>
+</div>
+
+<div id="content">
+<h2>Dashboard</h2>
+<p>Select a module to open it.</p>
+</div>
+</main>
+
+<footer>EDUSPHERE PRO © 2026 | One Platform. Every School.</footer>
+
+<script>
+function show(name){
+document.getElementById("content").innerHTML=
+"<h2>"+name+"</h2><p>"+name+" section selected.</p><p>This is the initial dashboard. Secure login, database and working module features will be added in the next stages.</p>";
+}
+</script>
+
+</body>
+</html>
